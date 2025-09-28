@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: hsl(0, 0%, 100%);
+    
+}
+body{
+    background-color:hsl(0, 0%, 8%);
+}
+.ravi1{
+    width: 360px;
+    height: 500px;
+    background-color:hsl(0, 0%, 12%);
+    margin-top: 3cm;
+    margin-left: 16cm;
+}
+.ravi1 img{
+    width: 70px;
+    height: 70px;
+    border-radius: 100%;
+    margin-top: 1cm;
+    margin-left: 3.5cm;
+}
+.ravi2{
+      text-align: center;
+      padding: 0.5cm;
+      font-weight: 700;
+}
+.ravi3 span{
+    color: hsl(75, 94%, 57%);
+    font-weight: 600;
+    margin-left: 2.4cm;
+}
+p{
+    font-size: 14px;
+    padding: 0.9cm;
+   text-align: center;
+    font-weight: 400;
+}
+.ravi4{
+    text-align: center;
+padding: 9px;
+width: 250px;
+margin-left: 1cm;
+background-color: hsl(0, 0%, 20%);
+margin-top: 0.1cm;
+}
+.ravi5 {
+    text-align: center;
+    padding: 9px;
+    width: 250px;
+    margin-left: +1cm;
+    background-color: hsl(0, 0%, 20%);
+    margin-top: 0.1cm;
+}
+.ravi6 {
+    text-align: center;
+    padding: 9px;
+    width: 250px;
+    margin-left: 1cm;
+    background-color: hsl(0, 0%, 20%);
+    margin-top: 0.1cm;
+}
+.ravi7 {
+    text-align: center;
+    padding: 9px;
+    width: 250px;
+    margin-left: 1cm;
+    background-color:hsl(0, 0%, 20%);
+    margin-top: 0.1cm;
+}
+.ravi8 {
+    text-align: center;
+    padding: 9px;
+    width: 250px;
+    margin-left: 1cm;
+    background-color:hsl(0, 0%, 20%);
+    margin-top: 0.1cm;
+}
+.ravi4:hover{
+    background-color: yellow;
+}
+.ravi5:hover{
+    background-color: yellow;
+}
+.ravi6:hover{
+    background-color: yellow;
+}
+.ravi7:hover{
+    background-color: yellow;
+}
+.ravi8:hover{
+    background-color: yellow;
+}
